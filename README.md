@@ -51,7 +51,7 @@ requirements.txt
 ## Catatan penting
 
 - **Torque Clustering** memakai implementasi ulang berdasarkan paper Yang & Lin (IEEE TPAMI 2025), karena kode
-  resmi hanya tersedia untuk MATLAB (terenkripsi). Tuliskan ini di laporan.
+  resmi hanya tersedia untuk MATLAB (terenkripsi).
 - **Data demo** adalah data buatan untuk mencoba aplikasi. Jangan dipakai untuk hasil penelitian.
 - Jika `pyflasc` / `fast-hdbscan` gagal dipasang, aplikasi tetap jalan; FLASC dan PLSCAN hanya tidak muncul di pilihan.
 - ARI di menu Evaluasi adalah **ARI stabilitas** (data diambil acak 80%, di-cluster ulang, dibandingkan dengan hasil
